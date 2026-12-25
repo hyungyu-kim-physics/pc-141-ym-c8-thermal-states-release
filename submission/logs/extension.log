@@ -1,0 +1,15 @@
+building TraceIR
+'Wilson.trace_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+building MatrixIR
+'Wilson.matrix_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrix_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+building GaugeIR
+'Wilson.orbit_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbit_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+building PositiveIntegral
+'Wilson.positive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+building CutIR
+'Wilson.cut_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PASS 5

@@ -1,0 +1,11 @@
+PC-141 / YM-C8 RC4
+no checking program for this problem
+
+Local verification on 26 December 2026 KST. No official checker verdict.
+Full proof build and kernel replay output in evidence/build.log.
+Additional expanded-signature and negative checks in evidence/window.log.
+Run bash verify.sh from a clean extraction to repeat both checks.
+Seven intended failures in RejectIR.lean and three in RejectWindow.lean.
+71 modules plus Window. 1450 declarations, 543 unsafe or partial entries
+skipped. 907 safe declarations replayed. Safe dependency union contains
+only propext, Classical.choice and Quot.sound.

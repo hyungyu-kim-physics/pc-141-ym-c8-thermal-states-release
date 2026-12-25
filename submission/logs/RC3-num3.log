@@ -1,0 +1,17 @@
+Convex trapezoid upper certificate: 532453450323116689/864000000000000000
+Budget at all L >= 660, cleared slack exceeds 1/500
+b = 16 finite lower 113786283/13421772800 local limit lower 101645209693926904546211/11596411699200000000000000
+b = 26 finite lower 81694945661/652584576800 local limit lower 2617340778212728787021831/20882706457600000000000000
+Rational ratio tests 2000
+PASS
+Quaternion derivative norms, all 255 nonempty slot sets: PASS
+b 16 Q 113786283/13421772800
+b 25 Q 9059449391481/76293945312500
+b 26 Q 81694945661/652584576800
+Cyclic transforms, absolute tolerance 1e-10: 2772 PASS
+Direct torus enumeration, L=4 through 32: PASS
+b 0.75 maximum absolute errors 3.977E-3 3.977E-9 3.977E-15
+b 3 maximum absolute errors 4.101E-5 4.101E-11 4.101E-17
+b 26 maximum absolute errors 4.545E-5 4.545E-11 4.545E-17
+b 100 maximum absolute errors 1.552E-4 1.551E-10 1.551E-16
+16 word pairs including diagonal, 3 forward steps per pair: PASS

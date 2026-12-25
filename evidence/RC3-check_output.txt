@@ -1,0 +1,42 @@
+Local reproducibility report, RC3. No official checker. Linux and cached Mathlib 4.20.0. Clean project directory.
+Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)
+BUILD PASS 71. Linter warnings retained.
+kernel3
+KERNEL EQUALITY constructors=7 recursors=7
+SAFE AXIOM UNION #[propext, Quot.sound, Classical.choice]
+PASS declarations=1437 unsafe_or_partial_skipped=543
+Expected rejections only: [6, 8, 10, 12, 14, 18, 20]
+'Wilson.block_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_variance_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_summed_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cubic_from_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cubic_from_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel72
+KERNEL EQUALITY constructors=7 recursors=7
+SAFE AXIOM UNION #[propext, Quot.sound, Classical.choice]
+PASS declarations=1450 unsafe_or_partial_skipped=543
+Convex trapezoid upper certificate: 532453450323116689/864000000000000000
+Budget at all L >= 660, cleared slack exceeds 1/500
+b = 16 finite lower 113786283/13421772800 local limit lower 101645209693926904546211/11596411699200000000000000
+b = 26 finite lower 81694945661/652584576800 local limit lower 2617340778212728787021831/20882706457600000000000000
+Rational ratio tests 2000
+PASS
+Quaternion derivative norms, all 255 nonempty slot sets: PASS
+b 16 Q 113786283/13421772800
+b 25 Q 9059449391481/76293945312500
+b 26 Q 81694945661/652584576800
+Cyclic transforms, absolute tolerance 1e-10: 2772 PASS
+Direct torus enumeration, L=4 through 32: PASS
+b 0.75 maximum absolute errors 3.977E-3 3.977E-9 3.977E-15
+b 3 maximum absolute errors 4.101E-5 4.101E-11 4.101E-17
+b 26 maximum absolute errors 4.545E-5 4.545E-11 4.545E-17
+b 100 maximum absolute errors 1.552E-4 1.551E-10 1.551E-16
+16 word pairs including diagonal, 3 forward steps per pair: PASS
+Source guard PASS. 71 original modules and Window. No cycle in local imports.
+Order: Wilson.Affine Wilson.Boltzmann Wilson.Compact Wilson.Group Wilson.Inject Wilson.Positive Wilson.Balance Wilson.Orbit Wilson.Cylinder Wilson.Lattice Wilson.Rep Wilson.Weighted Wilson.Borel Wilson.Consistent Wilson.UpdateDefect Wilson.CylBalance Wilson.Finite Wilson.Periods Wilson.Region Pressure Wilson.Infrared Wilson.Symmetry Wilson.Columns Wilson.Consistency Wilson.Lift Wilson.States Wilson.Boost Wilson.Fourier Wilson.FiniteDLR Wilson.LocalLaw Wilson.Weak Modes Strip Wilson.Sharp Wilson.Conclusion Gradient Wilson.Strong Loss Wilson Bulk Energy WilsonEnvelope Weak WilsonPeriod Window Cap Fraction WilsonPairs Axial Contact Cyclic Direction Physical PlaneBound Project Exponential Slots Ratio RealLinks Transfer Direct Jet Stencil WilsonIR Raw Quantitative Bridge TraceIR PositiveIntegral MatrixIR GaugeIR CutIR
+16 lower 113786283/13421772800
+25 lower 9059449391481/76293945312500
+26 lower 81694945661/652584576800
+34 lower 896096821341/5580605952800
+100 lower 34925240700062583/156250000000000000
+PASS endpoint, cyclic ratio and block-law tests

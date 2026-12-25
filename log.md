@@ -1,0 +1,22 @@
+# Research and verification log · 24 December 2026 KST
+
+This retrospective account describes AI-assisted work under human direction. AI developed the derivations, Lean sources, tests and writing. A complete original timestamped agent trajectory is unavailable. This record does not establish discovery priority or support a Grade A trajectory claim.
+
+1. The baseline proof used an integrated bound of 6/7 and a sufficient coupling of 34. Rechecked the Wilson measure, loop, Fourier conventions, finite-set update and weak-limit theorem against the roadmap. Borgs and Seiler established the underlying phase theorem. No numerical comparison with their printed constants is claimed.
+2. Derived the differentiated exponential kernel estimate and separated gauge projection from pointwise kernel positivity. Optimized the one-dimensional transfer ratio before taking the maximum over the three momentum coordinates.
+3. Replaced a right sum with a convex trapezoid bound on the lower branch plus the exact quadratic tail. The even endpoint correction offsets the terminal half-cell error. This yields the eventual budget 617/1000 with the sufficient cubic threshold 660.
+4. Added WilsonEnvelope, WilsonPeriod and WilsonPairs. An initial proof used an unavailable auxiliary lemma. The corrected argument clears a positive denominator and proves a polynomial inequality. The finite-list input permits arbitrary tolerance and avoids a uniform truncation rank.
+5. Rechecked all 255 nonempty derivative-slot sets on one eight-link sample, 2,772 cyclic transforms and the shell multiplicities for all side lengths 4 through 32. The additional regression tests are independent of the arithmetic certificate but were written within the same AI-assisted project.
+6. Checked the proof-to-code correspondence of the three written hypotheses and the output PairAt. Reproduced the arithmetic certificate with exact output comparison. See README.md for the executable workflow and the scope of the formalization.
+7. On 24 December 2026 (KST), replayed the earlier compiled modules after a byte comparison of all Lean sources. In a separate build directory with no project objects, compiled all 37 modules from source with Lean 4.20.0 against the existing Mathlib environment. The fresh replay and negative-control outputs matched the first replay and negative run byte for byte. The compiler emitted linter warnings. The replay counted 578 declarations and excluded 160 unsafe or partial entries from the safe-declaration sweep. The union for safe declarations was propext, Quot.sound and Classical.choice. All four intended failures were detected.
+
+8. The 71-module extension separates integrated_grid_IR from cut_IR. It replaces the earlier finite-pair input in the second route by representation assumptions. See submission/Verification.md for the prior full compilation and adapted kernel replay.
+9. Release check on 24 December 2026 KST. Matched the 71 Lean source files to the sources beside the previously built objects and replayed those objects. Reran the seven rejection controls and three numerical scripts. This check reuses the previous compilation. Source comparison alone cannot authenticate compiled objects. Rebuild from source for independent review.
+
+## RC3 internal review, 24 December 2026 KST
+
+AI retrieved the current project criteria, matched the accepted index to the roadmap, inspected theorem signatures and proof paths, and reconstructed the distinction between weighted energy and unweighted spectral mass. A random shift of independent sign blocks improves the original finite-mode counterexample by also defeating long-range order in the limiting field. The example is outside the Wilson family.
+
+The new Window module uses a cross moment against the full mean. The first development version failed to rewrite a finite sum and an integral involving subtraction of functions. Explicitly fixing the multiplier and expanding the pointwise integrand resolved the errors. Only the final source belongs to this release. The ordinary cubic block result and the state-selection result are separate consequences of the same floor. See Scope.md in submission.
+
+AI performed the proof development, formalization, testing, literature comparison and drafting. The user directed the research and requested this audit. No individual human proof, code contribution, consent, approval, independent expert sign-off or full original discovery trace is represented. This is a retrospective record.

@@ -1,0 +1,21 @@
+# Prior work and the scope of YM-C8
+
+The [roadmap](https://openrsi.foundation/openrsi-physics/yang-mills/) marks the thermal statement as solved and invites a formal deduction from infrared information to the pair. [Borgs and Seiler](https://doi.org/10.1007/BF01208780) have priority for the underlying phase theorem. We follow the roadmap attribution. We do not certify a symbol-by-symbol match to their printed inequalities or claim better thresholds. The written derivations state their own inputs.
+
+On 26 December 2026 KST the [accepted contributions file](https://openrsi.foundation/openrsi-physics/data/commons_contributions.json) and the [roadmap data](https://openrsi.foundation/openrsi-physics/data/yangmills.json) returned the same [113 PC-141 issue numbers](Registry.md). No entry was assigned to YM-C8. The [earlier comparison](Comparison-RC3.md) is a dated record of a smaller set. The ledger screen is not an audit of every proof.
+
+| Comparison | What the earlier result supplies | Boundary of this contribution |
+|---|---|---|
+| [#6342](https://github.com/OpenRSI-Foundation/physics-commons/issues/6342), YM-A1 | Finite Wilson probability and gauge invariance | We work on the eight-layer slab and pass to ordered infinite-volume laws. |
+| [#6345](https://github.com/OpenRSI-Foundation/physics-commons/issues/6345), YM-A3 | Weak subsequences and DLR for free boxes and periodic boxes with all periods diverging | The temporal period here stays eight. We control the local update defect of a positive-part tilt and select states with opposite signs. |
+| [#6348](https://github.com/OpenRSI-Foundation/physics-commons/issues/6348), YM-A10 | Transfer operator spectral properties | These do not supply the specific mode bound assumed here. |
+| [#6377](https://github.com/OpenRSI-Foundation/physics-commons/issues/6377), YM-E4, and [#6744](https://github.com/OpenRSI-Foundation/physics-commons/issues/6744), YM-C3 | Static forces and loop estimates | The present question concerns thermal state selection at fixed temporal period. The earlier #6377 explicitly excludes C8 ordering from its claim. |
+| [#4243](https://github.com/OpenRSI-Foundation/physics-commons/issues/4243) and [#4258](https://github.com/OpenRSI-Foundation/physics-commons/issues/4258), YM-C7 | Perimeter bounds in center-neutral representations and a symmetric construction | Our order parameter changes sign under the center flip. |
+| [#4256](https://github.com/OpenRSI-Foundation/physics-commons/issues/4256), YM-C1, and [#4786](https://github.com/OpenRSI-Foundation/physics-commons/issues/4786), YM-B16 | Mixing and anisotropic decay estimates | Different regimes and conclusions from low-temperature order on a fixed slab. |
+| [#4872](https://github.com/OpenRSI-Foundation/physics-commons/issues/4872), YM-D9, and [#6909](https://github.com/OpenRSI-Foundation/physics-commons/issues/6909), YM-R12 | A theorem audit and a separate twisted finite-size analysis | Comparison for statement precision and verification only. |
+
+For #6345, compare the [period quantifier in the statement](https://github.com/TianyuCodings/physics-commons-solutions/blob/9b410c35424e4ba7373cb48438cc5a5f87e00ac2/PC-000141/YM-A3/statement/Challenge.lean) with [the implemented proof](https://github.com/TianyuCodings/physics-commons-solutions/blob/9b410c35424e4ba7373cb48438cc5a5f87e00ac2/PC-000141/YM-A3/submission/Solution.lean).
+
+YM-A4 is also a dependency named by the roadmap. No accepted entry in this snapshot was assigned to that node. The local construction of the kernel and the proof of its consistency can be inspected in submission/lean/Wilson/LocalLaw.lean. The implementation does not import another contributor's project.
+
+Searches of the public issue index covered YM-C8, C8 with Wilson or Polyakov, center-related Gibbs states, center symmetry breaking, Borgs, and infrared bounds with SU(2). The C8 identifier returned #6377. The open [#7939](https://github.com/OpenRSI-Foundation/physics-commons/issues/7939) concerns tail and invariant fields, and [#7858](https://github.com/OpenRSI-Foundation/physics-commons/issues/7858) concerns C7. Neither is used as a premise. Search indexing, unlabelled references and inaccessible revisions limit any priority inference. We claim no first formalization.

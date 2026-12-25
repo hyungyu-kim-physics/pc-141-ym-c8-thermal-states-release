@@ -1,0 +1,1219 @@
+2026-12-26T06:06:36+09:00
+Source guard PASS. 71 original modules and Window. No cycle in local imports.
+Order: Wilson.Affine Wilson.Boltzmann Wilson.Compact Wilson.Group Wilson.Inject Wilson.Positive Wilson.Balance Wilson.Orbit Wilson.Cylinder Wilson.Lattice Wilson.Rep Wilson.Weighted Wilson.Borel Wilson.Consistent Wilson.UpdateDefect Wilson.CylBalance Wilson.Finite Wilson.Periods Wilson.Region Pressure Wilson.Infrared Wilson.Symmetry Wilson.Columns Wilson.Consistency Wilson.Lift Wilson.States Wilson.Boost Wilson.Fourier Wilson.FiniteDLR Wilson.LocalLaw Wilson.Weak Modes Strip Wilson.Sharp Wilson.Conclusion Gradient Wilson.Strong Loss Wilson Bulk Energy WilsonEnvelope Weak WilsonPeriod Window Cap Fraction WilsonPairs Axial Contact Cyclic Direction Physical PlaneBound Project Exponential Slots Ratio RealLinks Transfer Direct Jet Stencil WilsonIR Raw Quantitative Bridge TraceIR PositiveIntegral MatrixIR GaugeIR CutIR
+16 lower 113786283/13421772800
+25 lower 9059449391481/76293945312500
+26 lower 81694945661/652584576800
+34 lower 896096821341/5580605952800
+100 lower 34925240700062583/156250000000000000
+PASS endpoint, cyclic ratio and block-law tests
+Convex trapezoid upper certificate: 532453450323116689/864000000000000000
+Budget at all L >= 660, cleared slack exceeds 1/500
+b = 16 finite lower 113786283/13421772800 local limit lower 101645209693926904546211/11596411699200000000000000
+b = 26 finite lower 81694945661/652584576800 local limit lower 2617340778212728787021831/20882706457600000000000000
+Rational ratio tests 2000
+PASS
+Quaternion derivative norms, all 255 nonempty slot sets: PASS
+b 16 Q 113786283/13421772800
+b 25 Q 9059449391481/76293945312500
+b 26 Q 81694945661/652584576800
+Cyclic transforms, absolute tolerance 1e-10: 2772 PASS
+Direct torus enumeration, L=4 through 32: PASS
+b 0.75 maximum absolute errors 3.977E-3 3.977E-9 3.977E-15
+b 3 maximum absolute errors 4.101E-5 4.101E-11 4.101E-17
+b 26 maximum absolute errors 4.545E-5 4.545E-11 4.545E-17
+b 100 maximum absolute errors 1.552E-4 1.551E-10 1.551E-16
+16 word pairs including diagonal, 3 forward steps per pair: PASS
+Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)
+Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)
+Wilson.Boltzmann 0
+Wilson/Boltzmann.lean:23:0: warning: automatically included section variable(s) unused in theorem 'Wilson.density_cont':
+  [BorelSpace X]
+  [CompactSpace X]
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] [CompactSpace X] [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.Zpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.law_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.law_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.law_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Compact 0
+'Wilson.probabilityCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.probabilitySubseq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weak_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weak_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weak_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Inject 0
+'Wilson.eventually_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.eventually_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Affine 0
+Wilson/Affine.lean:122:58: warning: 'change (∫ x, -S x ∂μ) = 0' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'Wilson.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.odd_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Cylinder 0
+Wilson/Cylinder.lean:72:2: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Wilson.cylinder_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cylinder_dlr_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cylinder_symmetry_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Group 0
+'Wilson.quaternion_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instCompactSU2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.continuous_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.abs_tr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instHaarProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instHaarRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.haar_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.haar_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Orbit 0
+Wilson/Orbit.lean:18:8: warning: automatically included section variable(s) unused in theorem '_private.Wilson.Orbit.0.Wilson.orbitSlice':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [T2Space X]
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [Group K]
+  [MeasurableSpace K]
+  [BorelSpace K]
+  [T2Space K]
+  [CompactSpace K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace
+  X] [T2Space
+  X] [CompactSpace
+  X] [SecondCountableTopology
+  X] [Group
+  K] [MeasurableSpace
+  K] [BorelSpace K] [T2Space K] [CompactSpace K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Orbit.lean:22:8: warning: automatically included section variable(s) unused in theorem '_private.Wilson.Orbit.0.Wilson.orbitAvg':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [Group K]
+  [T2Space K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace X] [Group K] [T2Space K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.update_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Balance 0
+Wilson/Balance.lean:26:25: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Wilson.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.CylBalance 0
+Wilson/CylBalance.lean:14:0: warning: automatically included section variable(s) unused in theorem 'Wilson.cylinder_map':
+  [CompactSpace G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.cylinder_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cylinder_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Positive 0
+'Wilson.positivePart_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.first_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.positivePart_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Rep 0
+Wilson/Rep.lean:23:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Wilson/Rep.lean:26:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Wilson/Rep.lean:35:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Wilson/Rep.lean:51:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.matrixEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Consistent 0
+Wilson/Consistent.lean:19:0: warning: automatically included section variable(s) unused in theorem 'Wilson.update_consistent':
+  [T2Space K]
+  [SecondCountableTopology K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space K] [SecondCountableTopology K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.update_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Weighted 0
+Wilson/Weighted.lean:12:25: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Wilson.weighted_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Borel 0
+Wilson/Borel.lean:17:0: warning: automatically included section variable(s) unused in theorem 'Wilson.orbitDensity_cont':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [Group K]
+  [T2Space K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace X] [Group K] [T2Space K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Borel.lean:29:0: warning: automatically included section variable(s) unused in theorem 'Wilson.orbitDensity_value':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [T2Space X]
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [Group K]
+  [T2Space K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace
+  X] [T2Space
+  X] [CompactSpace
+  X] [SecondCountableTopology X] [Group K] [T2Space K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.orbitDensity_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbitDensity_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.updatedLaw_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.updatedLaw_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.UpdateDefect 0
+Wilson/UpdateDefect.lean:12:0: warning: automatically included section variable(s) unused in theorem 'Wilson.update_factor':
+  [MeasurableSpace X]
+  [TopologicalSpace X]
+  [BorelSpace X]
+  [T2Space X]
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [Group K]
+  [TopologicalSpace K]
+  [BorelSpace K]
+  [T2Space K]
+  [CompactSpace K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [TopologicalSpace
+  X] [BorelSpace
+  X] [T2Space
+  X] [CompactSpace
+  X] [SecondCountableTopology
+  X] [Group
+  K] [TopologicalSpace
+  K] [BorelSpace
+  K] [T2Space
+  K] [CompactSpace K] [SecondCountableTopology K] [IsTopologicalGroup K] [IsProbabilityMeasure ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.update_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Lattice 0
+Wilson/Lattice.lean:36:0: warning: automatically included section variable(s) unused in theorem 'Wilson.poly_abs':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:56:0: warning: automatically included section variable(s) unused in theorem 'Wilson.poly_center':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:72:0: warning: automatically included section variable(s) unused in theorem 'Wilson.center_twice':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:97:12: warning: automatically included section variable(s) unused in theorem 'Wilson.continuous_poly':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:116:12: warning: automatically included section variable(s) unused in theorem 'Wilson.continuous_center':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+
+Wilson.Periods 0
+Wilson/Periods.lean:73:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.continuous_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.projectSite_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.center_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.projectSite_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.projectEdge_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.gauge_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Region 0
+Wilson/Region.lean:31:0: warning: automatically included section variable(s) unused in theorem 'Wilson.modify_cont':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Region.lean:41:0: warning: automatically included section variable(s) unused in theorem 'Wilson.modify_mul':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.modify_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.action_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Symmetry 0
+'Wilson.gauge_limit_tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_limit_tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.center_limit_tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Lift 0
+'Wilson.cover_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cell_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localA_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.modify_lift_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.modify_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Consistency 0
+Wilson/Consistency.lean:8:0: warning: automatically included section variable(s) unused in theorem 'Wilson.localLeft':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Consistency.lean:43:0: warning: automatically included section variable(s) unused in theorem 'Wilson.modify_extend':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.nested_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.nested_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Finite 0
+Wilson/Finite.lean:23:0: warning: automatically included section variable(s) unused in theorem 'Wilson.base_center':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.partition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.wilson_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.gauge_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.center_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.plus_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.plus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.plus_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.finite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pressure 0
+'Wilson.event_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.States 0
+'Wilson.gamma_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.toDLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.flip_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.flip_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.flip_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Columns 0
+Wilson/Columns.lean:15:0: warning: automatically included section variable(s) unused in theorem 'Wilson.columns_mem':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Columns.lean:30:0: warning: automatically included section variable(s) unused in theorem 'Wilson.columns_card':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Columns.lean:34:0: warning: automatically included section variable(s) unused in theorem 'Wilson.poly_eq_of_column':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.columns_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.columns_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.untouched_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.untouched_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.avg_untouched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Wilson/Columns.lean:103:0: warning: automatically included section variable(s) unused in theorem 'Wilson.base_modify':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.base_modify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.untouched_modify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.avg_modify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.LocalLaw 0
+Wilson/LocalLaw.lean:15:0: warning: automatically included section variable(s) unused in theorem 'Wilson.fixed_mod':
+  [Countable R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.localLaw_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Infrared 0
+'Wilson.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.floor_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.FiniteDLR 0
+'Wilson.finite_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.finite_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Weak 0
+'Wilson.seq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.limit_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.limit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Boost 0
+'Wilson.better_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weightP_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.better_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Fourier 0
+'Wilson.mass_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.mass_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.integrate_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modes 0
+Modes.lean:67:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Wilson.Sharp 0
+'Wilson.sharp_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Strip 0
+Strip.lean:77:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Conclusion 0
+'Wilson.vol_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.torus_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.seq_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.limit_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.YM_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gradient 0
+'Wilson.mode_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Loss 0
+Loss.lean:27:5: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Energy 0
+
+Wilson.Strong 0
+'Wilson.Strong.limit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.torus_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.seq_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.limit_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.YM_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bulk 0
+Bulk.lean:45:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.bulk_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Weak 0
+'Wilson.uniform_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Fraction 0
+'Wilson.exceptional_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cap 0
+'Wilson.cap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson 0
+def Wilson.PairAt : ℝ → Prop :=
+fun b =>
+  ∃ μ ν,
+    WilsonGibbs b μ ∧
+      WilsonGibbs b ν ∧
+        Measure.map center ↑μ = ↑ν ∧
+          (∀ (g : Site ℤ → ↥SU2), Measure.map (gauge g) ↑μ = ↑μ ∧ Measure.map (gauge g) ↑ν = ↑ν) ∧
+            (∀ (x : Space ℤ), Measure.map (shift x) ↑μ = ↑μ ∧ Measure.map (shift x) ↑ν = ↑ν) ∧
+              √(1 / 8) ≤ ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧
+                ∫ (U : InfiniteCfg), poly 0 U ∂↑ν ≤ -√(1 / 8) ∧
+                  0 < ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧ ∫ (U : InfiniteCfg), poly 0 U ∂↑ν < 0 ∧ μ ≠ ν
+def Wilson.WilsonGibbs : ℝ → ProbabilityMeasure InfiniteCfg → Prop :=
+fun b μ =>
+  ∀ (D : Finset (Edge ℤ)) (f : InfiniteCfg → ℝ),
+    Measurable f →
+      ∀ (C : ℝ),
+        (∀ (U : InfiniteCfg), |f U| ≤ C) →
+          ∫ (U : InfiniteCfg), ∫ (V : FieldCfg ℤ), f V ∂localLaw b D U ∂↑μ = ∫ (U : InfiniteCfg), f U ∂↑μ
+def Wilson.IntegratedIR : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, fluct (Cube n) b ≤ 6 / 7 * IRconstant b
+def Wilson.PointwiseIR : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, ∀ χ ∈ active n, mass n b χ ≤ IRconstant b * green n χ
+def Wilson.OnSite : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, 1 / 4 ≤ onsite (Cube n) b
+def Wilson.GreenBudget : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop, ∑ χ ∈ active n, green n χ ≤ 6 / 7
+'Wilson.actual_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_integrated_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_pointwise_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.finite_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.sharp_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrixEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.allBorel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.energy_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.energy_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.energy_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonEnvelope 0
+'Wilson.envelope_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.envelope_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.envelope_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_envelope_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonPeriod 0
+'Wilson.period_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cyclic_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonPairs 0
+'Wilson.pairs_to_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Axial 0
+
+Contact 0
+'Wilson.LinkBlock.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cyclic 0
+
+Direction 0
+'Wilson.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Physical 0
+Physical.lean:67:5: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.plane_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Project 0
+Project.lean:41:3: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.contact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exponential 0
+'Wilson.ps_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Slots 0
+Slots.lean:22:3: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.Insertions.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaneBound 0
+'Wilson.local_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.states_of_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Ratio 0
+Ratio.lean:41:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.line_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transfer 0
+'Wilson.thermal_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.states_of_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Jet 0
+'Wilson.contact_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Stencil 0
+'Wilson.StencilData.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RealLinks 0
+'Wilson.correction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.farLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Direct 0
+'Wilson.local_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonIR 0
+'Wilson.contact_from_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.fixed_mode_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.wilson_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.states_from_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Raw 0
+Raw.lean:26:3: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.raw_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Quantitative 0
+'Wilson.integrated_grid_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.grid_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.band_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge 0
+'Wilson.model_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.model_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PositiveIntegral 0
+'Wilson.positive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TraceIR 0
+'Wilson.trace_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MatrixIR 0
+'Wilson.matrix_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrix_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GaugeIR 0
+'Wilson.orbit_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbit_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CutIR 0
+'Wilson.cut_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD PASS 71
+Axial 32
+axiomInfo Function.update._at.Wilson.ax._spec_2 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.transPhase._spec_1 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.ax._spec_1 unsafe=true partial=false
+axiomInfo Function.update._at.Wilson.transPhase._spec_2 unsafe=true partial=false
+Bridge 6
+Bulk 5
+Cap 10
+Contact 81
+axiomInfo Finset.sum._at.Wilson.sum2._spec_3 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.sum2._spec_2 unsafe=true partial=false
+axiomInfo Array.foldrMUnsafe.fold._at.Wilson.cuts._spec_4 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.LinkBlock.diffCost._spec_1 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.sum2._spec_1 unsafe=true partial=false
+axiomInfo List.eraseTR.go._at.Wilson.cuts._spec_3 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.LinkBlock.diffCost._spec_2 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.LinkBlock.weight._spec_1 unsafe=true partial=false
+axiomInfo Finset.erase._at.Wilson.cuts._spec_1 unsafe=true partial=false
+axiomInfo Multiset.erase._at.Wilson.cuts._spec_2 unsafe=true partial=false
+Cyclic 30
+axiomInfo Function.update._at.Wilson.wave._spec_2 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.wave._spec_1 unsafe=true partial=false
+Direct 11
+Direction 2
+Energy 11
+Exponential 16
+axiomInfo Finset.sum._at.Wilson.dotK._spec_1 unsafe=true partial=false
+Fraction 3
+Gradient 4
+Jet 27
+Loss 9
+Modes 40
+axiomInfo Fintype.piFinset._at.Wilson.vol._spec_2 unsafe=true partial=false
+axiomInfo Finset.pi._at.Wilson.vol._spec_3 unsafe=true partial=false
+axiomInfo Fintype.card._at.Wilson.vol._spec_1 unsafe=true partial=false
+axiomInfo Multiset.pi._at.Wilson.vol._spec_4 unsafe=true partial=false
+axiomInfo Multiset.Pi.cons._at.Wilson.vol._spec_5 unsafe=true partial=false
+Physical 24
+PlaneBound 7
+Pressure 2
+Project 6
+Quantitative 12
+Ratio 15
+Raw 8
+RealLinks 59
+axiomInfo Finset.inf'._at.Wilson.pivot._spec_2 unsafe=true partial=false
+axiomInfo Finset.inf._at.Wilson.pivot._spec_3 unsafe=true partial=false
+axiomInfo Finset.min'._at.Wilson.pivot._spec_1 unsafe=true partial=false
+axiomInfo Nat.cast._at.Wilson.nearWord._spec_1 unsafe=true partial=false
+Slots 44
+Stencil 47
+axiomInfo Wilson.StencilData.jet._elambda_3 unsafe=true partial=false
+axiomInfo Wilson.StencilData.jet._elambda_1 unsafe=true partial=false
+axiomInfo Wilson.StencilData.jet._elambda_2 unsafe=true partial=false
+Strip 18
+Transfer 22
+axiomInfo Function.update._at.Wilson.signal._spec_2 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.signal._spec_3 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.signal._spec_1 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.signal._spec_4 unsafe=true partial=false
+Weak 3
+Wilson 6
+Wilson.Affine 11
+Wilson.Balance 5
+Wilson.Boltzmann 10
+Wilson.Boost 12
+Wilson.Borel 8
+Wilson.Columns 17
+Wilson.Compact 5
+Wilson.Conclusion 6
+Wilson.Consistency 5
+Wilson.Consistent 4
+Wilson.CylBalance 2
+Wilson.Cylinder 4
+Wilson.Finite 30
+Wilson.FiniteDLR 2
+Wilson.Fourier 28
+axiomInfo Function.update._at.Wilson.denom._spec_2 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.denom._spec_1 unsafe=true partial=false
+Wilson.Group 30
+Wilson.Infrared 17
+Wilson.Inject 11
+axiomInfo Int.cast._at.Wilson.reduceSite._elambda_1._spec_1 unsafe=true partial=false
+axiomInfo Wilson.reduceSite._elambda_1 unsafe=true partial=false
+Wilson.Lattice 113
+axiomInfo Pi.single._at.Wilson.step._elambda_2._spec_1 unsafe=true partial=false
+axiomInfo Wilson.step._elambda_2 unsafe=true partial=false
+axiomInfo Function.update._at.Wilson.step._elambda_2._spec_2 unsafe=true partial=false
+axiomInfo Wilson.step._elambda_1 unsafe=true partial=false
+axiomInfo _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Wilson.center._spec_1 unsafe=true partial=false
+Wilson.Lift 5
+Wilson.LocalLaw 11
+Wilson.Orbit 8
+Wilson.Periods 21
+Wilson.Positive 7
+Wilson.Region 14
+Wilson.Rep 111
+axiomInfo Matrix.det._at.Wilson.matrixEquiv._spec_3 unsafe=true partial=false
+axiomInfo Matrix.detMonoidHom._at.Wilson.matrixEquiv._spec_2 unsafe=true partial=false
+axiomInfo MonoidHom.mk'._at.Wilson.matrixEquiv._spec_10 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.matrixEquiv._spec_12 unsafe=true partial=false
+axiomInfo Equiv.Perm.signAux3._at.Wilson.matrixEquiv._spec_7 unsafe=true partial=false
+axiomInfo Equiv.swap._at.Wilson.matrixEquiv._spec_9 unsafe=true partial=false
+axiomInfo Equiv.Perm.signAux2._at.Wilson.matrixEquiv._spec_8 unsafe=true partial=false
+axiomInfo MultilinearMap.mkPiAlgebra._at.Wilson.matrixEquiv._spec_14 unsafe=true partial=false
+axiomInfo MultilinearMap.alternatization._at.Wilson.matrixEquiv._spec_5 unsafe=true partial=false
+axiomInfo MultilinearMap.compLinearMap._at.Wilson.matrixEquiv._spec_17 unsafe=true partial=false
+axiomInfo RingHom.id._at.Wilson.matrixEquiv._spec_16 unsafe=true partial=false
+axiomInfo Submonoid.comap._at.Wilson.matrixEquiv._spec_19 unsafe=true partial=false
+axiomInfo Equiv.Perm.sign._at.Wilson.matrixEquiv._spec_6 unsafe=true partial=false
+axiomInfo unitary._at.Wilson.matrixEquiv._spec_1 unsafe=true partial=false
+axiomInfo MultilinearMap.domDomCongr._at.Wilson.matrixEquiv._spec_11 unsafe=true partial=false
+axiomInfo MonoidHom.mker._at.Wilson.matrixEquiv._spec_18 unsafe=true partial=false
+axiomInfo Matrix.detRowAlternating._at.Wilson.matrixEquiv._spec_4 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.matrixEquiv._spec_13 unsafe=true partial=false
+axiomInfo LinearMap.proj._at.Wilson.matrixEquiv._spec_15 unsafe=true partial=false
+Wilson.Sharp 3
+Wilson.States 21
+Wilson.Strong 9
+Wilson.Symmetry 3
+Wilson.UpdateDefect 3
+Wilson.Weak 7
+Wilson.Weighted 1
+WilsonEnvelope 16
+WilsonIR 8
+WilsonPairs 10
+WilsonPeriod 2
+TraceIR 143
+axiomInfo npowBinRec._at.Wilson.Slice.moment._spec_1 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Slice.moment._spec_3 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.entry._spec_1 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Slice.moment._spec_15 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_17 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Slice.moment._spec_20 unsafe=true partial=false
+axiomInfo Matrix.trace._at.Wilson.Slice.moment._spec_26 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_21 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_16 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_25 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_22 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.entry._spec_4 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_24 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.Slice.moment._spec_6 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_12 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_19 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_7 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_4 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_8 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_5 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_27 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_18 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_2 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Slice.moment._spec_9 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_11 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.entry._spec_5 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_10 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.entry._spec_3 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_23 unsafe=true partial=false
+axiomInfo npowBinRec._at.Wilson.Slice.moment._spec_13 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_14 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.entry._spec_2 unsafe=true partial=false
+MatrixIR 114
+axiomInfo Matrix.trace._at.Wilson.Sample.cyclic._spec_25 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_15 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_20 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_4 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Sample.cyclic._spec_19 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_13 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Sample.cyclic._spec_14 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_18 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_6 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_24 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_16 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_7 unsafe=true partial=false
+axiomInfo npowBinRec._at.Wilson.Sample.cyclic._spec_12 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_10 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_26 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_23 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Sample.cyclic._spec_3 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_2 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_21 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Sample.cyclic._spec_8 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_22 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_9 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_5 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_17 unsafe=true partial=false
+axiomInfo npowBinRec._at.Wilson.Sample.cyclic._spec_1 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_11 unsafe=true partial=false
+GaugeIR 29
+PositiveIntegral 6
+CutIR 5
+KERNEL EQUALITY constructors=7 recursors=7
+SAFE AXIOM UNION #[propext, Quot.sound, Classical.choice]
+PASS declarations=1437 unsafe_or_partial_skipped=543
+RejectIR.lean:6:20: error: type mismatch
+  wilson_envelope h hj
+has type
+  ThermalLaw b → EnvelopeIR b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+RejectIR.lean:8:38: error: application type mismatch
+  wilson_envelope h ht
+argument
+  ht
+has type
+  ThermalLaw b : Prop
+but is expected to have type
+  Jets b : Prop
+RejectIR.lean:10:16: error: type mismatch
+  model_IR h hj ht
+has type
+  EnvelopeIR b : Prop
+but is expected to have type
+  PairAt b : Prop
+RejectIR.lean:12:20: error: type mismatch
+  model_IR h hj
+has type
+  SpectralLaws b → EnvelopeIR b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+RejectIR.lean:14:20: error: type mismatch
+  integrated_grid_IR 1 ?m.1797 h
+has type
+  ∑ χ, freq 1 χ * mass 1 b χ ≤ gridCost 1 b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+RejectIR.lean:18:20: error: type mismatch
+  cut_IR h hc
+has type
+  OrbitLaws b → EnvelopeIR b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+RejectIR.lean:20:29: error: application type mismatch
+  cut_IR h ho
+argument
+  ho
+has type
+  OrbitLaws b : Prop
+but is expected to have type
+  CutLaws b : Prop
+
+Expected rejections only: [6, 8, 10, 12, 14, 18, 20]
+def Wilson.WilsonJet : ℕ → ℝ → Fin 3 → Prop :=
+fun n b i =>
+  ∀ (t : Cube n) (a : Sp n → ℝ) (p q : ℝ → ℝ),
+    Continuous p → Continuous q → 0 ≤ ∫ (U : FieldCfg (Cube n)), jetTest b i (cutTest i t a) p q U ∂wilson (Cube n) b
+def Wilson.Thermal : {n : ℕ} → (Cube n → ℂ) → Prop :=
+fun {n} g =>
+  ∃ N a r,
+    (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ a k j) ∧
+      (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ r k j ∧ r k j ≤ 1) ∧
+        ∀ (t : Cube n), Filter.Tendsto (fun k => ↑(∑ j, a k j * line n (r k j) t)) Filter.atTop (nhds (g t))
+def Wilson.PairAt : ℝ → Prop :=
+fun b =>
+  ∃ μ ν,
+    WilsonGibbs b μ ∧
+      WilsonGibbs b ν ∧
+        MeasureTheory.Measure.map center ↑μ = ↑ν ∧
+          (∀ (g : Site ℤ → ↥SU2),
+              MeasureTheory.Measure.map (Wilson.gauge g) ↑μ = ↑μ ∧ MeasureTheory.Measure.map (Wilson.gauge g) ↑ν = ↑ν) ∧
+            (∀ (x : Space ℤ),
+                MeasureTheory.Measure.map (shift x) ↑μ = ↑μ ∧ MeasureTheory.Measure.map (shift x) ↑ν = ↑ν) ∧
+              √(1 / 8) ≤ ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧
+                ∫ (U : InfiniteCfg), poly 0 U ∂↑ν ≤ -√(1 / 8) ∧
+                  0 < ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧ ∫ (U : InfiniteCfg), poly 0 U ∂↑ν < 0 ∧ μ ≠ ν
+def Wilson.EnvelopeIR : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, ∀ χ ∈ active n, mass n b χ ≤ IRconstant b * window n χ
+def Wilson.RawLaw : {n : ℕ} → (Cube n → ℂ) → Prop :=
+fun {n} g =>
+  ∃ N s t H,
+    (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ s k j) ∧
+      (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ t k j) ∧
+        ∀ (u : Cube n),
+          Filter.Tendsto (fun k => ↑(∑ j, H k j ^ 2 * twoPowers n (s k j) (t k j) u)) Filter.atTop (nhds (g u))
+def Wilson.JointModel : {n : ℕ} → ℝ → Fin 3 → (Sp n → ℝ) → Prop :=
+fun {n} b i h =>
+  ∃ N A d,
+    d ^ 2 = ∑ x, h x ^ 2 ∧
+      ∀ (F : ℝ × ℝ → ℝ),
+        Continuous F →
+          Filter.Tendsto
+            (fun k => ∑ x, ∑ y, ((A k).K x y * ∑ j, (A k).v j x * (A k).v j y) * F (d * (A k).H x, d * (A k).H y))
+            Filter.atTop (nhds (∫ (U : FieldCfg (Cube n)), F (leftH h U, rightH i h U) ∂wilson (Cube n) b))
+structure Wilson.StencilData (b : ℝ) (X : Type) [Fintype X] : Type
+number of parameters: 3
+fields:
+  Wilson.StencilData.K : X → X → ℝ
+  Wilson.StencilData.H : X → ℝ
+  Wilson.StencilData.W : Insertions X 1
+  Wilson.StencilData.m : ℕ
+  Wilson.StencilData.v : Fin self.m → X → ℝ
+  Wilson.StencilData.posK : ∀ (x y : X), 0 ≤ self.K x y
+  Wilson.StencilData.posL : ∀ (x y : X), 0 ≤ ∑ j, self.v j x * self.v j y
+  Wilson.StencilData.dim : ℕ
+  Wilson.StencilData.terms : ℕ
+  Wilson.StencilData.z : ℕ → X → Fin self.terms → Fin self.dim → ℝ
+  Wilson.StencilData.value : ℕ → X → Fin self.terms → ℝ
+  Wilson.StencilData.deriv : ℕ → X → Fin self.terms → ℝ
+  Wilson.StencilData.expansion : ∀ (f g : X → ℝ) (x y : X),
+      Filter.Tendsto
+        (fun k => mixedStencil (2 * b) (self.z k) (fun a p => f a * self.value k a p + g a * self.deriv k a p) x y)
+        Filter.atTop
+        (nhds
+          (self.K x y *
+            (f x * f y + f x * g y * self.H x + g x * f y * self.H y +
+              g x * g y * (self.H x * self.H y + ∑ s ∈ cuts, charge b s * self.W.overlap s x y))))
+constructor:
+  Wilson.StencilData.mk {b : ℝ} {X : Type} [Fintype X] (K : X → X → ℝ) (H : X → ℝ) (W : Insertions X 1) (m : ℕ)
+    (v : Fin m → X → ℝ) (posK : ∀ (x y : X), 0 ≤ K x y) (posL : ∀ (x y : X), 0 ≤ ∑ j, v j x * v j y) (dim terms : ℕ)
+    (z : ℕ → X → Fin terms → Fin dim → ℝ) (value deriv : ℕ → X → Fin terms → ℝ)
+    (expansion :
+      ∀ (f g : X → ℝ) (x y : X),
+        Filter.Tendsto (fun k => mixedStencil (2 * b) (z k) (fun a p => f a * value k a p + g a * deriv k a p) x y)
+          Filter.atTop
+          (nhds
+            (K x y *
+              (f x * f y + f x * g y * H x + g x * f y * H y +
+                g x * g y * (H x * H y + ∑ s ∈ cuts, charge b s * W.overlap s x y))))) :
+    StencilData b X
+def Wilson.SpectralLaws : ℝ → Prop :=
+fun b => ∀ᶠ (m : ℕ) in Filter.atTop, ∀ (χ : Modes m) (i : Fin 3), RawLaw (transverse b χ i)
+def Wilson.JointLaws : ℝ → Prop :=
+fun b => ∀ᶠ (m : ℕ) in Filter.atTop, ∀ (i : Fin 3) (t : Cube m) (a : Sp m → ℝ), JointModel b i (cutTest i t a)
+def Wilson.gridCost : ℕ → ℝ → ℝ :=
+fun m b => 24 * (3072 / ↑m ^ 2 + 128 * Real.log (2 * ↑m + 1) / b)
+Wilson.integrated_grid_IR (n : ℕ) {m : ℕ} {b : ℝ} (hm : 0 < m) (hb : 0 < b) : ∑ χ, freq n χ * mass n b χ ≤ gridCost m b
+Wilson.grid_tail (n : ℕ) {m : ℕ} {b δ : ℝ} (hm : 0 < m) (hb : 0 < b) : ↑(badModes n b δ).card * δ ≤ vol n * gridCost m b
+Wilson.band_weight (n : ℕ) {m : ℕ} {b δ : ℝ} (hm : 0 < m) (hb : 0 < b) (S : Finset (Modes n))
+  (hS : ∀ χ ∈ S, δ ≤ freq n χ) : δ * ∑ χ ∈ S, mass n b χ ≤ gridCost m b
+Wilson.uniform_gradient {ε : ℝ} (hε : 0 < ε) :
+  ∃ B, 0 < B ∧ ∀ (b : ℝ), B ≤ b → ∀ (n : ℕ) (i : Fin 3), ∑ χ, denom n χ i * mass n b χ ≤ ε
+Wilson.exceptional_density {δ ε : ℝ} (hd : 0 < δ) (he : 0 < ε) :
+  ∃ B, 0 < B ∧ ∀ (b : ℝ), B ≤ b → ∀ (n : ℕ) (i : Fin 3), ↑(exceptional n b δ i).card ≤ ε * vol n
+Wilson.thermal_mode {n : ℕ} (χ : Modes n) (i : Fin 3) (hu : 0 < denom n χ i) (g : Cube n → ℂ) (hg : Thermal g) :
+  signal χ i g ≤ factorIR n (denom n χ i) * bill fun t => (g t).re
+Wilson.wilson_envelope {b : ℝ} (hb : 0 < b) (hj : Jets b) (ht : ThermalLaw b) : EnvelopeIR b
+Wilson.model_IR {b : ℝ} (hb : 0 < b) (hj : JointLaws b) (ht : SpectralLaws b) : EnvelopeIR b
+Wilson.model_states {b : ℝ} (hb : 26 ≤ b) (hj : JointLaws b) (ht : SpectralLaws b) (ha : EnvelopeBudget)
+  (ho : OnSite b) : PairAt b
+Wilson.raw_IR {b : ℝ} (hb : 0 < b) (hj : Jets b)
+  (h : ∀ᶠ (m : ℕ) in Filter.atTop, ∀ (χ : Modes m) (i : Fin 3), RawLaw (transverse b χ i)) : EnvelopeIR b
+Wilson.ps_exp {X I : Type} [Fintype X] [Fintype I] (v : X → I → ℝ) {J : ℝ} (hj : 0 ≤ J) :
+  ps fun x y => Real.exp (J * dotK v x y)
+'Wilson.model_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.model_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.wilson_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.grid_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.uniform_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.integrated_grid_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.exceptional_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.contact_from_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.raw_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.ps_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Wilson.CutLaw : {n : ℕ} → ℝ → Fin 3 → (Sp n → ℝ) → Prop :=
+fun {n} b i h =>
+  ∃ W H d,
+    d ^ 2 = ∑ x, h x ^ 2 ∧
+      Continuous H ∧
+        Continuous (Function.uncurry W) ∧
+          (∀ (x y : BoxCfg n), W x y = W y x) ∧
+            (∀ (F : ℝ × ℝ → ℝ),
+                Continuous F →
+                  ∫ (U : FieldCfg (Cube n)), F (leftH h U, rightH i h U) ∂wilson (Cube n) b =
+                    ∫ (x : FieldCfg (Cube n)),
+                      ∫ (y : FieldCfg (Cube n)), W x y * F (d * H x, d * H y) ∂base (Cube n) ∂base (Cube n)) ∧
+              ∀ (m : ℕ) (x : Fin m → BoxCfg n),
+                ∃ A,
+                  (∀ (j : Fin m), A.H j = H (x j)) ∧ ∀ (j k : Fin m), A.K j k * ∑ l, A.v l j * A.v l k = W (x j) (x k)
+def Wilson.OrbitLaw : {n : ℕ} → ℝ → (Cube n → ℂ) → Prop :=
+fun {n} b g => ∃ N A, ∀ (u : Cube n), Filter.Tendsto (fun k => ↑((A k).loopTrace b u)) Filter.atTop (nhds (g u))
+structure Wilson.OrbitGrid (m : ℕ) : Type
+number of parameters: 1
+fields:
+  Wilson.OrbitGrid.dim : ℕ
+  Wilson.OrbitGrid.terms : ℕ
+  Wilson.OrbitGrid.z : Fin m → Fin self.terms → Fin self.dim → ℝ
+  Wilson.OrbitGrid.w : Fin m → Fin self.terms → ℝ
+  Wilson.OrbitGrid.h : Fin m → ℝ
+constructor:
+  Wilson.OrbitGrid.mk {m : ℕ} (dim terms : ℕ) (z : Fin m → Fin terms → Fin dim → ℝ) (w : Fin m → Fin terms → ℝ)
+    (h : Fin m → ℝ) : OrbitGrid m
+def Wilson.OrbitGrid.kernel : {m : ℕ} → OrbitGrid m → ℝ → Matrix (Fin m) (Fin m) ℝ :=
+fun {m} A b => Matrix.of (mixedStencil (2 * b) A.z A.w)
+def Wilson.OrbitGrid.loopTrace : {m n : ℕ} → OrbitGrid m → ℝ → Cube n → ℝ :=
+fun {m n} A b u =>
+  2 * (A.kernel b ^ ZMod.val u * Matrix.diagonal A.h * A.kernel b ^ (side n - ZMod.val u) * Matrix.diagonal A.h).trace
+Wilson.positive_integral {X : Type} [MeasurableSpace X] (μ : MeasureTheory.Measure X)
+  [MeasureTheory.IsProbabilityMeasure μ] (K : X → X → ℝ) (hs : ∀ (x y : X), K x y = K y x)
+  (hd : MeasureTheory.Integrable (fun x => K x x) μ) (hr : ∀ (x : X), MeasureTheory.Integrable (K x) μ)
+  (ha : MeasureTheory.Integrable (rows μ K) μ) (h : ∀ (n : ℕ) (x : Fin n → X), 0 ≤ ∑ i, ∑ j, K (x i) (x j)) :
+  0 ≤ ∫ (x : X), ∫ (y : X), K x y ∂μ ∂μ
+Wilson.matrix_IR {b : ℝ} (hb : 0 < b) (hj : JointLaws b) (ht : MatrixLaws b) : EnvelopeIR b
+Wilson.orbit_IR {b : ℝ} (hb : 0 < b) (hj : JointLaws b) (ht : OrbitLaws b) : EnvelopeIR b
+Wilson.cut_IR {b : ℝ} (hb : 0 < b) (hj : CutLaws b) (ht : OrbitLaws b) : EnvelopeIR b
+Wilson.cut_states {b : ℝ} (hb : 26 ≤ b) (hj : CutLaws b) (ht : OrbitLaws b) (ha : EnvelopeBudget) (ho : OnSite b) :
+  PairAt b
+'Wilson.cut_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.positive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrix_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbit_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.block_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_variance_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_summed_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cubic_from_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cubic_from_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axial 32
+axiomInfo Function.update._at.Wilson.ax._spec_2 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.transPhase._spec_1 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.ax._spec_1 unsafe=true partial=false
+axiomInfo Function.update._at.Wilson.transPhase._spec_2 unsafe=true partial=false
+Bridge 6
+Bulk 5
+Cap 10
+Contact 81
+axiomInfo Finset.sum._at.Wilson.sum2._spec_3 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.sum2._spec_2 unsafe=true partial=false
+axiomInfo Array.foldrMUnsafe.fold._at.Wilson.cuts._spec_4 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.LinkBlock.diffCost._spec_1 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.sum2._spec_1 unsafe=true partial=false
+axiomInfo List.eraseTR.go._at.Wilson.cuts._spec_3 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.LinkBlock.diffCost._spec_2 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.LinkBlock.weight._spec_1 unsafe=true partial=false
+axiomInfo Finset.erase._at.Wilson.cuts._spec_1 unsafe=true partial=false
+axiomInfo Multiset.erase._at.Wilson.cuts._spec_2 unsafe=true partial=false
+Cyclic 30
+axiomInfo Function.update._at.Wilson.wave._spec_2 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.wave._spec_1 unsafe=true partial=false
+Direct 11
+Direction 2
+Energy 11
+Exponential 16
+axiomInfo Finset.sum._at.Wilson.dotK._spec_1 unsafe=true partial=false
+Fraction 3
+Gradient 4
+Jet 27
+Loss 9
+Modes 40
+axiomInfo Fintype.piFinset._at.Wilson.vol._spec_2 unsafe=true partial=false
+axiomInfo Finset.pi._at.Wilson.vol._spec_3 unsafe=true partial=false
+axiomInfo Fintype.card._at.Wilson.vol._spec_1 unsafe=true partial=false
+axiomInfo Multiset.pi._at.Wilson.vol._spec_4 unsafe=true partial=false
+axiomInfo Multiset.Pi.cons._at.Wilson.vol._spec_5 unsafe=true partial=false
+Physical 24
+PlaneBound 7
+Pressure 2
+Project 6
+Quantitative 12
+Ratio 15
+Raw 8
+RealLinks 59
+axiomInfo Finset.inf'._at.Wilson.pivot._spec_2 unsafe=true partial=false
+axiomInfo Finset.inf._at.Wilson.pivot._spec_3 unsafe=true partial=false
+axiomInfo Finset.min'._at.Wilson.pivot._spec_1 unsafe=true partial=false
+axiomInfo Nat.cast._at.Wilson.nearWord._spec_1 unsafe=true partial=false
+Slots 44
+Stencil 47
+axiomInfo Wilson.StencilData.jet._elambda_3 unsafe=true partial=false
+axiomInfo Wilson.StencilData.jet._elambda_1 unsafe=true partial=false
+axiomInfo Wilson.StencilData.jet._elambda_2 unsafe=true partial=false
+Strip 18
+Transfer 22
+axiomInfo Function.update._at.Wilson.signal._spec_2 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.signal._spec_3 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.signal._spec_1 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.signal._spec_4 unsafe=true partial=false
+Weak 3
+Wilson 6
+Wilson.Affine 11
+Wilson.Balance 5
+Wilson.Boltzmann 10
+Wilson.Boost 12
+Wilson.Borel 8
+Wilson.Columns 17
+Wilson.Compact 5
+Wilson.Conclusion 6
+Wilson.Consistency 5
+Wilson.Consistent 4
+Wilson.CylBalance 2
+Wilson.Cylinder 4
+Wilson.Finite 30
+Wilson.FiniteDLR 2
+Wilson.Fourier 28
+axiomInfo Function.update._at.Wilson.denom._spec_2 unsafe=true partial=false
+axiomInfo Pi.single._at.Wilson.denom._spec_1 unsafe=true partial=false
+Wilson.Group 30
+Wilson.Infrared 17
+Wilson.Inject 11
+axiomInfo Int.cast._at.Wilson.reduceSite._elambda_1._spec_1 unsafe=true partial=false
+axiomInfo Wilson.reduceSite._elambda_1 unsafe=true partial=false
+Wilson.Lattice 113
+axiomInfo Pi.single._at.Wilson.step._elambda_2._spec_1 unsafe=true partial=false
+axiomInfo Wilson.step._elambda_2 unsafe=true partial=false
+axiomInfo Function.update._at.Wilson.step._elambda_2._spec_2 unsafe=true partial=false
+axiomInfo Wilson.step._elambda_1 unsafe=true partial=false
+axiomInfo _private.Init.Data.Option.Basic.0.Option.decEqOption.«_@».Init.Data.Option.Basic._hyg.4._at.Wilson.center._spec_1 unsafe=true partial=false
+Wilson.Lift 5
+Wilson.LocalLaw 11
+Wilson.Orbit 8
+Wilson.Periods 21
+Wilson.Positive 7
+Wilson.Region 14
+Wilson.Rep 111
+axiomInfo Matrix.det._at.Wilson.matrixEquiv._spec_3 unsafe=true partial=false
+axiomInfo Matrix.detMonoidHom._at.Wilson.matrixEquiv._spec_2 unsafe=true partial=false
+axiomInfo MonoidHom.mk'._at.Wilson.matrixEquiv._spec_10 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.matrixEquiv._spec_12 unsafe=true partial=false
+axiomInfo Equiv.Perm.signAux3._at.Wilson.matrixEquiv._spec_7 unsafe=true partial=false
+axiomInfo Equiv.swap._at.Wilson.matrixEquiv._spec_9 unsafe=true partial=false
+axiomInfo Equiv.Perm.signAux2._at.Wilson.matrixEquiv._spec_8 unsafe=true partial=false
+axiomInfo MultilinearMap.mkPiAlgebra._at.Wilson.matrixEquiv._spec_14 unsafe=true partial=false
+axiomInfo MultilinearMap.alternatization._at.Wilson.matrixEquiv._spec_5 unsafe=true partial=false
+axiomInfo MultilinearMap.compLinearMap._at.Wilson.matrixEquiv._spec_17 unsafe=true partial=false
+axiomInfo RingHom.id._at.Wilson.matrixEquiv._spec_16 unsafe=true partial=false
+axiomInfo Submonoid.comap._at.Wilson.matrixEquiv._spec_19 unsafe=true partial=false
+axiomInfo Equiv.Perm.sign._at.Wilson.matrixEquiv._spec_6 unsafe=true partial=false
+axiomInfo unitary._at.Wilson.matrixEquiv._spec_1 unsafe=true partial=false
+axiomInfo MultilinearMap.domDomCongr._at.Wilson.matrixEquiv._spec_11 unsafe=true partial=false
+axiomInfo MonoidHom.mker._at.Wilson.matrixEquiv._spec_18 unsafe=true partial=false
+axiomInfo Matrix.detRowAlternating._at.Wilson.matrixEquiv._spec_4 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.matrixEquiv._spec_13 unsafe=true partial=false
+axiomInfo LinearMap.proj._at.Wilson.matrixEquiv._spec_15 unsafe=true partial=false
+Wilson.Sharp 3
+Wilson.States 21
+Wilson.Strong 9
+Wilson.Symmetry 3
+Wilson.UpdateDefect 3
+Wilson.Weak 7
+Wilson.Weighted 1
+WilsonEnvelope 16
+WilsonIR 8
+WilsonPairs 10
+WilsonPeriod 2
+TraceIR 143
+axiomInfo npowBinRec._at.Wilson.Slice.moment._spec_1 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Slice.moment._spec_3 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.entry._spec_1 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Slice.moment._spec_15 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_17 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Slice.moment._spec_20 unsafe=true partial=false
+axiomInfo Matrix.trace._at.Wilson.Slice.moment._spec_26 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_21 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_16 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_25 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_22 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.entry._spec_4 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_24 unsafe=true partial=false
+axiomInfo Multiset.sum._at.Wilson.Slice.moment._spec_6 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_12 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_19 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_7 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_4 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_8 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_5 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.moment._spec_27 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_18 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_2 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Slice.moment._spec_9 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.moment._spec_11 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.entry._spec_5 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_10 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Slice.entry._spec_3 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_23 unsafe=true partial=false
+axiomInfo npowBinRec._at.Wilson.Slice.moment._spec_13 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Slice.moment._spec_14 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Slice.entry._spec_2 unsafe=true partial=false
+MatrixIR 114
+axiomInfo Matrix.trace._at.Wilson.Sample.cyclic._spec_25 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_15 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_20 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_4 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Sample.cyclic._spec_19 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_13 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Sample.cyclic._spec_14 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_18 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_6 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_24 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_16 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_7 unsafe=true partial=false
+axiomInfo npowBinRec._at.Wilson.Sample.cyclic._spec_12 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_10 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_26 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_23 unsafe=true partial=false
+axiomInfo npowBinRec.go._at.Wilson.Sample.cyclic._spec_3 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_2 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_21 unsafe=true partial=false
+axiomInfo Nat.binaryRec._at.Wilson.Sample.cyclic._spec_8 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_22 unsafe=true partial=false
+axiomInfo Matrix.diagonal._at.Wilson.Sample.cyclic._spec_9 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_5 unsafe=true partial=false
+axiomInfo dotProduct._at.Wilson.Sample.cyclic._spec_17 unsafe=true partial=false
+axiomInfo npowBinRec._at.Wilson.Sample.cyclic._spec_1 unsafe=true partial=false
+axiomInfo Finset.sum._at.Wilson.Sample.cyclic._spec_11 unsafe=true partial=false
+GaugeIR 29
+PositiveIntegral 6
+CutIR 5
+Window 13
+KERNEL EQUALITY constructors=7 recursors=7
+SAFE AXIOM UNION #[propext, Quot.sound, Classical.choice]
+PASS declarations=1450 unsafe_or_partial_skipped=543
+2026-12-26T06:10:35+09:00
+EXIT=0

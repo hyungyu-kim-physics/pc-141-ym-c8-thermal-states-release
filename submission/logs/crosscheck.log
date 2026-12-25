@@ -1,0 +1,6 @@
+Quaternion derivative norms, all 255 nonempty slot sets: PASS
+b 16 Q 113786283/13421772800
+b 25 Q 9059449391481/76293945312500
+b 26 Q 81694945661/652584576800
+Cyclic transforms, absolute tolerance 1e-10: 2772 PASS
+Direct torus enumeration, L=4 through 32: PASS

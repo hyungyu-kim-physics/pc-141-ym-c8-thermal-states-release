@@ -1,0 +1,159 @@
+def Wilson.WilsonJet : ℕ → ℝ → Fin 3 → Prop :=
+fun n b i =>
+  ∀ (t : Cube n) (a : Sp n → ℝ) (p q : ℝ → ℝ),
+    Continuous p → Continuous q → 0 ≤ ∫ (U : FieldCfg (Cube n)), jetTest b i (cutTest i t a) p q U ∂wilson (Cube n) b
+def Wilson.Thermal : {n : ℕ} → (Cube n → ℂ) → Prop :=
+fun {n} g =>
+  ∃ N a r,
+    (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ a k j) ∧
+      (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ r k j ∧ r k j ≤ 1) ∧
+        ∀ (t : Cube n), Filter.Tendsto (fun k => ↑(∑ j, a k j * line n (r k j) t)) Filter.atTop (nhds (g t))
+def Wilson.PairAt : ℝ → Prop :=
+fun b =>
+  ∃ μ ν,
+    WilsonGibbs b μ ∧
+      WilsonGibbs b ν ∧
+        MeasureTheory.Measure.map center ↑μ = ↑ν ∧
+          (∀ (g : Site ℤ → ↥SU2),
+              MeasureTheory.Measure.map (Wilson.gauge g) ↑μ = ↑μ ∧ MeasureTheory.Measure.map (Wilson.gauge g) ↑ν = ↑ν) ∧
+            (∀ (x : Space ℤ),
+                MeasureTheory.Measure.map (shift x) ↑μ = ↑μ ∧ MeasureTheory.Measure.map (shift x) ↑ν = ↑ν) ∧
+              √(1 / 8) ≤ ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧
+                ∫ (U : InfiniteCfg), poly 0 U ∂↑ν ≤ -√(1 / 8) ∧
+                  0 < ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧ ∫ (U : InfiniteCfg), poly 0 U ∂↑ν < 0 ∧ μ ≠ ν
+def Wilson.EnvelopeIR : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, ∀ χ ∈ active n, mass n b χ ≤ IRconstant b * window n χ
+def Wilson.RawLaw : {n : ℕ} → (Cube n → ℂ) → Prop :=
+fun {n} g =>
+  ∃ N s t H,
+    (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ s k j) ∧
+      (∀ (k : ℕ) (j : Fin (N k)), 0 ≤ t k j) ∧
+        ∀ (u : Cube n),
+          Filter.Tendsto (fun k => ↑(∑ j, H k j ^ 2 * twoPowers n (s k j) (t k j) u)) Filter.atTop (nhds (g u))
+def Wilson.JointModel : {n : ℕ} → ℝ → Fin 3 → (Sp n → ℝ) → Prop :=
+fun {n} b i h =>
+  ∃ N A d,
+    d ^ 2 = ∑ x, h x ^ 2 ∧
+      ∀ (F : ℝ × ℝ → ℝ),
+        Continuous F →
+          Filter.Tendsto
+            (fun k => ∑ x, ∑ y, ((A k).K x y * ∑ j, (A k).v j x * (A k).v j y) * F (d * (A k).H x, d * (A k).H y))
+            Filter.atTop (nhds (∫ (U : FieldCfg (Cube n)), F (leftH h U, rightH i h U) ∂wilson (Cube n) b))
+structure Wilson.StencilData (b : ℝ) (X : Type) [Fintype X] : Type
+number of parameters: 3
+fields:
+  Wilson.StencilData.K : X → X → ℝ
+  Wilson.StencilData.H : X → ℝ
+  Wilson.StencilData.W : Insertions X 1
+  Wilson.StencilData.m : ℕ
+  Wilson.StencilData.v : Fin self.m → X → ℝ
+  Wilson.StencilData.posK : ∀ (x y : X), 0 ≤ self.K x y
+  Wilson.StencilData.posL : ∀ (x y : X), 0 ≤ ∑ j, self.v j x * self.v j y
+  Wilson.StencilData.dim : ℕ
+  Wilson.StencilData.terms : ℕ
+  Wilson.StencilData.z : ℕ → X → Fin self.terms → Fin self.dim → ℝ
+  Wilson.StencilData.value : ℕ → X → Fin self.terms → ℝ
+  Wilson.StencilData.deriv : ℕ → X → Fin self.terms → ℝ
+  Wilson.StencilData.expansion : ∀ (f g : X → ℝ) (x y : X),
+      Filter.Tendsto
+        (fun k => mixedStencil (2 * b) (self.z k) (fun a p => f a * self.value k a p + g a * self.deriv k a p) x y)
+        Filter.atTop
+        (nhds
+          (self.K x y *
+            (f x * f y + f x * g y * self.H x + g x * f y * self.H y +
+              g x * g y * (self.H x * self.H y + ∑ s ∈ cuts, charge b s * self.W.overlap s x y))))
+constructor:
+  Wilson.StencilData.mk {b : ℝ} {X : Type} [Fintype X] (K : X → X → ℝ) (H : X → ℝ) (W : Insertions X 1) (m : ℕ)
+    (v : Fin m → X → ℝ) (posK : ∀ (x y : X), 0 ≤ K x y) (posL : ∀ (x y : X), 0 ≤ ∑ j, v j x * v j y) (dim terms : ℕ)
+    (z : ℕ → X → Fin terms → Fin dim → ℝ) (value deriv : ℕ → X → Fin terms → ℝ)
+    (expansion :
+      ∀ (f g : X → ℝ) (x y : X),
+        Filter.Tendsto (fun k => mixedStencil (2 * b) (z k) (fun a p => f a * value k a p + g a * deriv k a p) x y)
+          Filter.atTop
+          (nhds
+            (K x y *
+              (f x * f y + f x * g y * H x + g x * f y * H y +
+                g x * g y * (H x * H y + ∑ s ∈ cuts, charge b s * W.overlap s x y))))) :
+    StencilData b X
+def Wilson.SpectralLaws : ℝ → Prop :=
+fun b => ∀ᶠ (m : ℕ) in Filter.atTop, ∀ (χ : Modes m) (i : Fin 3), RawLaw (transverse b χ i)
+def Wilson.JointLaws : ℝ → Prop :=
+fun b => ∀ᶠ (m : ℕ) in Filter.atTop, ∀ (i : Fin 3) (t : Cube m) (a : Sp m → ℝ), JointModel b i (cutTest i t a)
+def Wilson.gridCost : ℕ → ℝ → ℝ :=
+fun m b => 24 * (3072 / ↑m ^ 2 + 128 * Real.log (2 * ↑m + 1) / b)
+Wilson.integrated_grid_IR (n : ℕ) {m : ℕ} {b : ℝ} (hm : 0 < m) (hb : 0 < b) : ∑ χ, freq n χ * mass n b χ ≤ gridCost m b
+Wilson.grid_tail (n : ℕ) {m : ℕ} {b δ : ℝ} (hm : 0 < m) (hb : 0 < b) : ↑(badModes n b δ).card * δ ≤ vol n * gridCost m b
+Wilson.band_weight (n : ℕ) {m : ℕ} {b δ : ℝ} (hm : 0 < m) (hb : 0 < b) (S : Finset (Modes n))
+  (hS : ∀ χ ∈ S, δ ≤ freq n χ) : δ * ∑ χ ∈ S, mass n b χ ≤ gridCost m b
+Wilson.uniform_gradient {ε : ℝ} (hε : 0 < ε) :
+  ∃ B, 0 < B ∧ ∀ (b : ℝ), B ≤ b → ∀ (n : ℕ) (i : Fin 3), ∑ χ, denom n χ i * mass n b χ ≤ ε
+Wilson.exceptional_density {δ ε : ℝ} (hd : 0 < δ) (he : 0 < ε) :
+  ∃ B, 0 < B ∧ ∀ (b : ℝ), B ≤ b → ∀ (n : ℕ) (i : Fin 3), ↑(exceptional n b δ i).card ≤ ε * vol n
+Wilson.thermal_mode {n : ℕ} (χ : Modes n) (i : Fin 3) (hu : 0 < denom n χ i) (g : Cube n → ℂ) (hg : Thermal g) :
+  signal χ i g ≤ factorIR n (denom n χ i) * bill fun t => (g t).re
+Wilson.wilson_envelope {b : ℝ} (hb : 0 < b) (hj : Jets b) (ht : ThermalLaw b) : EnvelopeIR b
+Wilson.model_IR {b : ℝ} (hb : 0 < b) (hj : JointLaws b) (ht : SpectralLaws b) : EnvelopeIR b
+Wilson.model_states {b : ℝ} (hb : 26 ≤ b) (hj : JointLaws b) (ht : SpectralLaws b) (ha : EnvelopeBudget)
+  (ho : OnSite b) : PairAt b
+Wilson.raw_IR {b : ℝ} (hb : 0 < b) (hj : Jets b)
+  (h : ∀ᶠ (m : ℕ) in Filter.atTop, ∀ (χ : Modes m) (i : Fin 3), RawLaw (transverse b χ i)) : EnvelopeIR b
+Wilson.ps_exp {X I : Type} [Fintype X] [Fintype I] (v : X → I → ℝ) {J : ℝ} (hj : 0 ≤ J) :
+  ps fun x y => Real.exp (J * dotK v x y)
+'Wilson.model_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.model_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.wilson_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.grid_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.uniform_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.integrated_grid_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.exceptional_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.contact_from_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.raw_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.ps_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Wilson.CutLaw : {n : ℕ} → ℝ → Fin 3 → (Sp n → ℝ) → Prop :=
+fun {n} b i h =>
+  ∃ W H d,
+    d ^ 2 = ∑ x, h x ^ 2 ∧
+      Continuous H ∧
+        Continuous (Function.uncurry W) ∧
+          (∀ (x y : BoxCfg n), W x y = W y x) ∧
+            (∀ (F : ℝ × ℝ → ℝ),
+                Continuous F →
+                  ∫ (U : FieldCfg (Cube n)), F (leftH h U, rightH i h U) ∂wilson (Cube n) b =
+                    ∫ (x : FieldCfg (Cube n)),
+                      ∫ (y : FieldCfg (Cube n)), W x y * F (d * H x, d * H y) ∂base (Cube n) ∂base (Cube n)) ∧
+              ∀ (m : ℕ) (x : Fin m → BoxCfg n),
+                ∃ A,
+                  (∀ (j : Fin m), A.H j = H (x j)) ∧ ∀ (j k : Fin m), A.K j k * ∑ l, A.v l j * A.v l k = W (x j) (x k)
+def Wilson.OrbitLaw : {n : ℕ} → ℝ → (Cube n → ℂ) → Prop :=
+fun {n} b g => ∃ N A, ∀ (u : Cube n), Filter.Tendsto (fun k => ↑((A k).loopTrace b u)) Filter.atTop (nhds (g u))
+structure Wilson.OrbitGrid (m : ℕ) : Type
+number of parameters: 1
+fields:
+  Wilson.OrbitGrid.dim : ℕ
+  Wilson.OrbitGrid.terms : ℕ
+  Wilson.OrbitGrid.z : Fin m → Fin self.terms → Fin self.dim → ℝ
+  Wilson.OrbitGrid.w : Fin m → Fin self.terms → ℝ
+  Wilson.OrbitGrid.h : Fin m → ℝ
+constructor:
+  Wilson.OrbitGrid.mk {m : ℕ} (dim terms : ℕ) (z : Fin m → Fin terms → Fin dim → ℝ) (w : Fin m → Fin terms → ℝ)
+    (h : Fin m → ℝ) : OrbitGrid m
+def Wilson.OrbitGrid.kernel : {m : ℕ} → OrbitGrid m → ℝ → Matrix (Fin m) (Fin m) ℝ :=
+fun {m} A b => Matrix.of (mixedStencil (2 * b) A.z A.w)
+def Wilson.OrbitGrid.loopTrace : {m n : ℕ} → OrbitGrid m → ℝ → Cube n → ℝ :=
+fun {m n} A b u =>
+  2 * (A.kernel b ^ ZMod.val u * Matrix.diagonal A.h * A.kernel b ^ (side n - ZMod.val u) * Matrix.diagonal A.h).trace
+Wilson.positive_integral {X : Type} [MeasurableSpace X] (μ : MeasureTheory.Measure X)
+  [MeasureTheory.IsProbabilityMeasure μ] (K : X → X → ℝ) (hs : ∀ (x y : X), K x y = K y x)
+  (hd : MeasureTheory.Integrable (fun x => K x x) μ) (hr : ∀ (x : X), MeasureTheory.Integrable (K x) μ)
+  (ha : MeasureTheory.Integrable (rows μ K) μ) (h : ∀ (n : ℕ) (x : Fin n → X), 0 ≤ ∑ i, ∑ j, K (x i) (x j)) :
+  0 ≤ ∫ (x : X), ∫ (y : X), K x y ∂μ ∂μ
+Wilson.matrix_IR {b : ℝ} (hb : 0 < b) (hj : JointLaws b) (ht : MatrixLaws b) : EnvelopeIR b
+Wilson.orbit_IR {b : ℝ} (hb : 0 < b) (hj : JointLaws b) (ht : OrbitLaws b) : EnvelopeIR b
+Wilson.cut_IR {b : ℝ} (hb : 0 < b) (hj : CutLaws b) (ht : OrbitLaws b) : EnvelopeIR b
+Wilson.cut_states {b : ℝ} (hb : 26 ≤ b) (hj : CutLaws b) (ht : OrbitLaws b) (ha : EnvelopeBudget) (ho : OnSite b) :
+  PairAt b
+'Wilson.cut_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.positive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrix_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbit_IR' depends on axioms: [propext, Classical.choice, Quot.sound]

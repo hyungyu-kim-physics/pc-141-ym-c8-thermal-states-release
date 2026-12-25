@@ -1,0 +1,34 @@
+RejectIR.lean:6:20: error: type mismatch
+  wilson_envelope h hj
+has type
+  ThermalLaw b → EnvelopeIR b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+RejectIR.lean:8:38: error: application type mismatch
+  wilson_envelope h ht
+argument
+  ht
+has type
+  ThermalLaw b : Prop
+but is expected to have type
+  Jets b : Prop
+RejectIR.lean:10:16: error: type mismatch
+  model_IR h hj ht
+has type
+  EnvelopeIR b : Prop
+but is expected to have type
+  PairAt b : Prop
+RejectIR.lean:12:20: error: type mismatch
+  model_IR h hj
+has type
+  SpectralLaws b → EnvelopeIR b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+RejectIR.lean:14:20: error: type mismatch
+  integrated_grid_IR 1 ?m.1797 h
+has type
+  ∑ χ, freq 1 χ * mass 1 b χ ≤ gridCost 1 b : Prop
+but is expected to have type
+  EnvelopeIR b : Prop
+
+Expected rejections only: [6, 8, 10, 12, 14]

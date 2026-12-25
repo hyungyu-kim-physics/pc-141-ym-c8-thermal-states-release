@@ -1,0 +1,31 @@
+Wilson.cubic_from_envelope {b : ℝ} (hb : 26 ≤ b) (hp : EnvelopeIR b) (ha : EnvelopeBudget) (ho : OnSite b) :
+  CubicConclusion b
+Wilson.cubic_from_integrated {b : ℝ} (hb : 34 ≤ b) (hi : IntegratedIR b) (ho : OnSite b) : CubicConclusion b
+Wilson.from_summed_modes {b : ℝ} (h : ∀ᶠ (n : ℕ) in atTop, ∑ χ ∈ active n, mass n b χ + 1 / 8 ≤ onsite (Cube n) b) :
+  CubicConclusion b
+'Wilson.cubic_from_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RejectWindow.lean:4:51: error: application type mismatch
+  cubic_from_envelope hb hi hs
+argument
+  hs
+has type
+  OnSite b : Prop
+but is expected to have type
+  EnvelopeBudget : Prop
+RejectWindow.lean:6:25: error: type mismatch
+  cubic_from_envelope hb hi hg
+has type
+  OnSite b → CubicConclusion b : Prop
+but is expected to have type
+  CubicConclusion b : Prop
+RejectWindow.lean:8:47: error: application type mismatch
+  cubic_from_integrated hb
+argument
+  hb
+has type
+  26 ≤ b : Prop
+but is expected to have type
+  34 ≤ b : Prop
+
+PASS expanded interface and Window rejections 4, 6, 8

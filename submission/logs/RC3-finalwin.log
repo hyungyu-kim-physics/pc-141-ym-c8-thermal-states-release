@@ -1,0 +1,5 @@
+'Wilson.block_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_variance_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_summed_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cubic_from_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cubic_from_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]

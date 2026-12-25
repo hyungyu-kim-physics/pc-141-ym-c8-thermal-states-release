@@ -1,0 +1,591 @@
+Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)
+Wilson.Boltzmann 0
+Wilson/Boltzmann.lean:23:0: warning: automatically included section variable(s) unused in theorem 'Wilson.density_cont':
+  [BorelSpace X]
+  [CompactSpace X]
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace X] [CompactSpace X] [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.Zpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.law_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.law_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.law_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Compact 0
+'Wilson.probabilityCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.probabilitySubseq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weak_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weak_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weak_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Inject 0
+'Wilson.eventually_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.eventually_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Affine 0
+Wilson/Affine.lean:122:58: warning: 'change (∫ x, -S x ∂μ) = 0' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'Wilson.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.odd_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Cylinder 0
+Wilson/Cylinder.lean:72:2: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Wilson.cylinder_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cylinder_dlr_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cylinder_symmetry_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Orbit 0
+Wilson/Orbit.lean:18:8: warning: automatically included section variable(s) unused in theorem '_private.Wilson.Orbit.0.Wilson.orbitSlice':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [T2Space X]
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [Group K]
+  [MeasurableSpace K]
+  [BorelSpace K]
+  [T2Space K]
+  [CompactSpace K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace
+  X] [T2Space
+  X] [CompactSpace
+  X] [SecondCountableTopology
+  X] [Group
+  K] [MeasurableSpace
+  K] [BorelSpace K] [T2Space K] [CompactSpace K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Orbit.lean:22:8: warning: automatically included section variable(s) unused in theorem '_private.Wilson.Orbit.0.Wilson.orbitAvg':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [Group K]
+  [T2Space K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace X] [Group K] [T2Space K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.update_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Group 0
+'Wilson.quaternion_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instCompactSU2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.continuous_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.abs_tr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instHaarProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.instHaarRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.haar_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.haar_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Balance 0
+Wilson/Balance.lean:26:25: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Wilson.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Positive 0
+'Wilson.positivePart_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.first_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.positivePart_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.CylBalance 0
+Wilson/CylBalance.lean:14:0: warning: automatically included section variable(s) unused in theorem 'Wilson.cylinder_map':
+  [CompactSpace G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.cylinder_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cylinder_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Consistent 0
+Wilson/Consistent.lean:19:0: warning: automatically included section variable(s) unused in theorem 'Wilson.update_consistent':
+  [T2Space K]
+  [SecondCountableTopology K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space K] [SecondCountableTopology K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.update_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Borel 0
+Wilson/Borel.lean:17:0: warning: automatically included section variable(s) unused in theorem 'Wilson.orbitDensity_cont':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [Group K]
+  [T2Space K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace X] [Group K] [T2Space K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Borel.lean:29:0: warning: automatically included section variable(s) unused in theorem 'Wilson.orbitDensity_value':
+  [MeasurableSpace X]
+  [BorelSpace X]
+  [T2Space X]
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [Group K]
+  [T2Space K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [BorelSpace
+  X] [T2Space
+  X] [CompactSpace
+  X] [SecondCountableTopology X] [Group K] [T2Space K] [SecondCountableTopology K] [IsTopologicalGroup K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.orbitDensity_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbitDensity_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.updatedLaw_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.updatedLaw_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.UpdateDefect 0
+Wilson/UpdateDefect.lean:12:0: warning: automatically included section variable(s) unused in theorem 'Wilson.update_factor':
+  [MeasurableSpace X]
+  [TopologicalSpace X]
+  [BorelSpace X]
+  [T2Space X]
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [Group K]
+  [TopologicalSpace K]
+  [BorelSpace K]
+  [T2Space K]
+  [CompactSpace K]
+  [SecondCountableTopology K]
+  [IsTopologicalGroup K]
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  X] [TopologicalSpace
+  X] [BorelSpace
+  X] [T2Space
+  X] [CompactSpace
+  X] [SecondCountableTopology
+  X] [Group
+  K] [TopologicalSpace
+  K] [BorelSpace
+  K] [T2Space
+  K] [CompactSpace K] [SecondCountableTopology K] [IsTopologicalGroup K] [IsProbabilityMeasure ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.update_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.update_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Weighted 0
+Wilson/Weighted.lean:12:25: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Wilson.weighted_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Rep 0
+Wilson/Rep.lean:23:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Wilson/Rep.lean:26:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Wilson/Rep.lean:35:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Wilson/Rep.lean:51:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.matrixEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Lattice 0
+Wilson/Lattice.lean:36:0: warning: automatically included section variable(s) unused in theorem 'Wilson.poly_abs':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:56:0: warning: automatically included section variable(s) unused in theorem 'Wilson.poly_center':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:72:0: warning: automatically included section variable(s) unused in theorem 'Wilson.center_twice':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:97:12: warning: automatically included section variable(s) unused in theorem 'Wilson.continuous_poly':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Lattice.lean:116:12: warning: automatically included section variable(s) unused in theorem 'Wilson.continuous_center':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+
+Wilson.Periods 0
+Wilson/Periods.lean:73:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.continuous_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.projectSite_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.center_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.projectSite_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.projectEdge_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.gauge_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Region 0
+Wilson/Region.lean:31:0: warning: automatically included section variable(s) unused in theorem 'Wilson.modify_cont':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Region.lean:41:0: warning: automatically included section variable(s) unused in theorem 'Wilson.modify_mul':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.modify_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.action_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Symmetry 0
+'Wilson.gauge_limit_tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_limit_tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.center_limit_tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Consistency 0
+Wilson/Consistency.lean:8:0: warning: automatically included section variable(s) unused in theorem 'Wilson.localLeft':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Consistency.lean:43:0: warning: automatically included section variable(s) unused in theorem 'Wilson.modify_extend':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.nested_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.nested_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Finite 0
+Wilson/Finite.lean:23:0: warning: automatically included section variable(s) unused in theorem 'Wilson.base_center':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.partition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.wilson_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.gauge_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.center_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.shift_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.plus_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.plus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.plus_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.finite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Lift 0
+'Wilson.cover_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cell_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localA_extendCfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.modify_lift_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.modify_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pressure 0
+'Wilson.event_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.States 0
+'Wilson.gamma_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.toDLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.flip_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.flip_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.flip_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Columns 0
+Wilson/Columns.lean:15:0: warning: automatically included section variable(s) unused in theorem 'Wilson.columns_mem':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Columns.lean:30:0: warning: automatically included section variable(s) unused in theorem 'Wilson.columns_card':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Wilson/Columns.lean:34:0: warning: automatically included section variable(s) unused in theorem 'Wilson.poly_eq_of_column':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.columns_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.columns_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.untouched_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.untouched_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.avg_untouched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.affine_column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Wilson/Columns.lean:103:0: warning: automatically included section variable(s) unused in theorem 'Wilson.base_modify':
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.base_modify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.untouched_modify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.avg_modify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.LocalLaw 0
+Wilson/LocalLaw.lean:15:0: warning: automatically included section variable(s) unused in theorem 'Wilson.fixed_mod':
+  [Countable R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable R] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Wilson.localLaw_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Infrared 0
+'Wilson.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.floor_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.FiniteDLR 0
+'Wilson.finite_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.finite_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Boost 0
+'Wilson.better_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.weightP_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.better_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Fourier 0
+'Wilson.mass_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.mass_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.integrate_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Weak 0
+'Wilson.seq_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.limit_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.limit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modes 0
+Modes.lean:67:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Wilson.Sharp 0
+'Wilson.sharp_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Strip 0
+Strip.lean:77:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gradient 0
+'Wilson.mode_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Loss 0
+Loss.lean:27:5: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Wilson.Conclusion 0
+'Wilson.vol_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.torus_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.seq_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.limit_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.YM_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Energy 0
+
+Bulk 0
+Bulk.lean:45:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.bulk_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Weak 0
+'Wilson.uniform_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson.Strong 0
+'Wilson.Strong.limit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.torus_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.seq_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.limit_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.Strong.YM_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Fraction 0
+'Wilson.exceptional_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cap 0
+'Wilson.cap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wilson 0
+def Wilson.PairAt : ℝ → Prop :=
+fun b =>
+  ∃ μ ν,
+    WilsonGibbs b μ ∧
+      WilsonGibbs b ν ∧
+        Measure.map center ↑μ = ↑ν ∧
+          (∀ (g : Site ℤ → ↥SU2), Measure.map (gauge g) ↑μ = ↑μ ∧ Measure.map (gauge g) ↑ν = ↑ν) ∧
+            (∀ (x : Space ℤ), Measure.map (shift x) ↑μ = ↑μ ∧ Measure.map (shift x) ↑ν = ↑ν) ∧
+              √(1 / 8) ≤ ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧
+                ∫ (U : InfiniteCfg), poly 0 U ∂↑ν ≤ -√(1 / 8) ∧
+                  0 < ∫ (U : InfiniteCfg), poly 0 U ∂↑μ ∧ ∫ (U : InfiniteCfg), poly 0 U ∂↑ν < 0 ∧ μ ≠ ν
+def Wilson.WilsonGibbs : ℝ → ProbabilityMeasure InfiniteCfg → Prop :=
+fun b μ =>
+  ∀ (D : Finset (Edge ℤ)) (f : InfiniteCfg → ℝ),
+    Measurable f →
+      ∀ (C : ℝ),
+        (∀ (U : InfiniteCfg), |f U| ≤ C) →
+          ∫ (U : InfiniteCfg), ∫ (V : FieldCfg ℤ), f V ∂localLaw b D U ∂↑μ = ∫ (U : InfiniteCfg), f U ∂↑μ
+def Wilson.IntegratedIR : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, fluct (Cube n) b ≤ 6 / 7 * IRconstant b
+def Wilson.PointwiseIR : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, ∀ χ ∈ active n, mass n b χ ≤ IRconstant b * green n χ
+def Wilson.OnSite : ℝ → Prop :=
+fun b => ∀ᶠ (n : ℕ) in Filter.atTop, 1 / 4 ≤ onsite (Cube n) b
+def Wilson.GreenBudget : Prop :=
+∀ᶠ (n : ℕ) in Filter.atTop, ∑ χ ∈ active n, green n χ ≤ 6 / 7
+'Wilson.actual_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_integrated_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_pointwise_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.finite_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.sharp_DLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrixEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.tr_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localLaw_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.allBorel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.poly_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.energy_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.energy_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.energy_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonEnvelope 0
+'Wilson.envelope_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.envelope_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.envelope_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_envelope_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonPeriod 0
+'Wilson.period_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cyclic_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonPairs 0
+'Wilson.pairs_to_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.from_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Axial 0
+
+Cyclic 0
+
+Contact 0
+'Wilson.LinkBlock.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Direction 0
+'Wilson.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Physical 0
+Physical.lean:67:5: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.plane_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Project 0
+Project.lean:41:3: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.contact_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaneBound 0
+'Wilson.local_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.states_of_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Ratio 0
+Ratio.lean:41:1: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.line_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exponential 0
+'Wilson.ps_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Slots 0
+Slots.lean:22:3: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.Insertions.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transfer 0
+'Wilson.thermal_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.states_of_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Jet 0
+'Wilson.contact_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Stencil 0
+'Wilson.StencilData.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RealLinks 0
+'Wilson.correction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.farLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Direct 0
+'Wilson.local_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WilsonIR 0
+'Wilson.contact_from_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.fixed_mode_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.wilson_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.states_from_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Raw 0
+Raw.lean:26:3: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Wilson.raw_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Quantitative 0
+'Wilson.integrated_grid_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.grid_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.band_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge 0
+'Wilson.model_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.model_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PositiveIntegral 0
+'Wilson.positive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TraceIR 0
+'Wilson.trace_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MatrixIR 0
+'Wilson.matrix_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.matrix_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GaugeIR 0
+'Wilson.orbit_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.orbit_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CutIR 0
+'Wilson.cut_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.cut_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD PASS 71
